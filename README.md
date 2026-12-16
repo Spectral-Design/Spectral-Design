@@ -1,4 +1,4 @@
-# Spectral Design
+![Spectral Design](./banner.png)
 
 **Independent software. Thoughtfully designed.**
 
